@@ -84,6 +84,6 @@ Die Fehler betreffen vor allem Buchstaben, die sich in Handschrift stark ähneln
 pip install numpy pandas matplotlib seaborn scikit-learn tensorflow
 ```
 
-Den Datensatz unter `projekt2/data/projekt2_train.csv` ablegen und das Notebook im Ordner `projekt2` ausführen. Die Laufzeit beträgt je nach Rechner etwa 30–60 Minuten (vor allem Kreuzvalidierung und CNN-Training).
+Den Datensatz unter `projekt2/data/projekt2_train.csv` ablegen und das Notebook im Ordner `projekt2` ausführen. Am längsten dauern die Kreuzvalidierung und das CNN-Training.
 
 **Technologien:** Python · pandas · NumPy · scikit-learn · TensorFlow/Keras · Matplotlib · Seaborn
